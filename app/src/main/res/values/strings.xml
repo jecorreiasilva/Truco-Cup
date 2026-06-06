@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Truco</string>
+    <string name="hist_rico_de_vit_rias">Histórico de Vitórias</string>
+    <string name="equipe_2_0_vit_rias">Equipe 2: 0 vitórias</string>
+    <string name="voltar_ao_jogo">Voltar ao Jogo</string>
+    <string name="hist_rico_de_jogadas">Histórico de Jogadas</string>
+    <string name="informar_nomes">Informar Nomes</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Cores Temáticas Truco Cup -->
+    <color name="green_pitch">#1E5631</color> <!-- Verde escuro para o fundo -->
+    <color name="green_cup">#009B3A</color>   <!-- Verde canarinho para os botões -->
+    <color name="gold_yellow">#FEC107</color> <!-- Amarelo ouro para detalhes/textos -->
+    <color name="red_card">#D32F2F</color>   <!-- Vermelho cartão para o botão zerar -->
+</resources>
